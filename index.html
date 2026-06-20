@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=git, initial-scale=1.0">
+    <title>QuantamThreat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <span>🛠 Dev Toggle:</span>
+        <button>Enable CSS</button>
+        <button>Disable JS</button>
+        <span>JS:ON</span>
+    </div>
+
+    <header>
+        <div class="N-container">
+            <a href="">⚛ QuantumThreat</a>
+            <nav id="Nlinks">
+                <a href="posts">Articles</a>
+
+                <a href="categories">Topics</a>
+
+                <a href="newslatter">Newsletter</a>
+
+                <a href="about">About</a>
+            </nav>
+            <div class="N-actions">
+                <button id="dark-mode">☀️</button>
+                <button id="dark-mode">☰</button>
+            </div>
+        </div>
+        <div>
+            <a href="posts">Articles</a>
+
+            <a href="categories">Topics</a>
+
+            <a href="newslatter">Newsletter</a>
+
+            <a href="about">About</a>
+        </div>
+    </header>
+    <main id="main-section">
+        <section id="Research">
+            <div>
+                <p class="R-label">Security Research · Est. 2025</p>
+                <h1>Is Quantum Computing the End of Modern Encryption?</h1>
+                <p class="R-text">
+                    Within the next decade, quantum computers may be capable of breaking the cryptographic systems that
+                    protect your bank, your email, and your identity. We cover what's at stake — and what comes next.
+                </p>
+                <a class="link-primary" href="posts">Read the Articles</a>
+            </div>
+        </section>
+        <div id="content-section">
+            <section id="posts">
+                <div class="section-header">
+                    <h2>Latest Articles</h2>
+                    <p>Explore our research on quantum computing and its security implications.</p>
+                </div>
+                <div id="filter-bar">
+                    <input id="search-input" type="text" placeholder="Search articles...">
+                    <div id="filter-buttons">
+                        <button class="filter-btn active" data-category="all">All</button>
+
+                        <button class="filter-btn " data-category="encryption">Encryption</button>
+
+                        <button class="filter-btn" data-category="quantum attacks">Quantam Attacks</button>
+
+                        <button class="filter-btn" data-category="future security">Future Security</button>
+
+                        <button class="filter-btn" data-category="ai-quantum">AI & Quantam</button>
+                    </div>
+                </div>
+                <div id="post-grid">
+                    <article class="blog-card" data-id="1">
+                        <div class="blog-card-image">⚡</div>
+                        <div class="blog-card-body">
+                            <span class="blog-card-category">Quantum Attacks</span>
+                            <h3 class="blog-card-title">How Shor's Algorithm Threatens RSA Encryption</h3>
+                            <p class="blog-card-desc">Shor's algorithm can factor large numbers exponentially faster
+                                than any classical computer. This puts RSA-2048, the backbone of internet security, at
+                                serious risk once quantum hardware matures.</p>
+                            <p class="blog-card-meta">📅 Jun 10, 2025</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a class="btn-primary btn-sm" href="#">Read More</a>
+                            <div class="card-actions">
+                                <button class="btn-sm btn-edit">Edit</button>
+                                <button class="btn-sm btn-delete">Delete</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="blog-card" data-id="2">
+                        <div class="blog-card-image">🔑</div>
+                        <div class="blog-card-body">
+                            <span class="blog-card-category">Cryptography</span>
+                            <h3 class="blog-card-title">The Math Behind Elliptic Curve Cryptography</h3>
+                            <p class="blog-card-category">Elliptic curve cryptography powers most modern key exchange,
+                                including your phone's Signal messages. We explain why ECC is also vulnerable to Shor's
+                                algorithm, and what replaces it.</p>
+                            <p>📅 Apr 18, 2025</p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a class="btn-primary btn-sm" href="#">Read More</a>
+                            <div class="card=section">
+                                <button class="btn-sm btn-edit">Edit</button>
+                                <button class="btn-sm btn-delete">Delete</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div id="admin-bar">
+                    <button class="btn-secondary">+ Add New Article</button>
+                </div>
+                <div id="article-form-box" class="hidden">
+                    <h3 id="form-title">Add New Article</h3>
+                    <form id="article-form">
+                        <div class="form-row">
+                            <label for="form-input-title">Title</label>
+
+                            <input id="form-input-title" type="text" placeholder="article title" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="form-input-desc">Description</label>
+
+                            <textarea id="form-input-desc" rows="3" placeholder="Short summury..." required></textarea>
+                        </div>
+                        <div class="form-row">
+                            <label for="form-input-category">Category</label>
+
+                            <select id="form-input-category" required>
+                                <option value="">--Select category--</option>
+                                <option value="encryption">Encryption</option>
+                                <option value="quantum attacks">Quantum Attacks</option>
+                                <option value="cryptography">Cryptography</option>
+                                <option value="future security">Future Security</option>
+                                <option value="ai-quantum">AI & Quantum</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <label for="form-input-date">Date</label>
+
+                            <input id="form-input-date" type="date" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="form-input-image">Image URL (optional)</label>
+
+                            <input id="form-input-image" type="text" placeholder="https://...">
+                        </div>
+                        <div class="form-actions">
+                            <button class="btn-primary" type="submit">Save Article</button>
+
+                            <button class="btn-ghost" type="button">Cancel</button>
+                        </div>
+                        <p id="form-error" class="form-error hidden"></p>
+                    </form>
+                </div>
+            </section>
+            <aside id="sidebar">
+                <div class="sidebar-widget">
+                    <h3>Search</h3>
+                    <input id="sidebar-search" type="text" placeholder="Serch article...">
+                </div>
+                <div class="sidebar-widget">
+                    <h3>Recent Posts</h3>
+                    <ul id="recent-posts-list">
+                        <li>
+                            ::maker
+                            <a href="#">How Shor's Algorithm Threatens RSA Encryption</a>
+                            <br>
+                            <small>Jun 10, 2025</small>
+                        </li>
+                        <li>
+                            ::marker
+                            <a href="#">What Is Post-Quantum Cryptography?</a>
+                            <br>
+                            <small>Jun 4, 2025</small>
+                        </li>
+                        <li>
+                            ::marker
+                            <a href="#">Your Passwords Are Safe — For Now</a>
+                            <br>
+                            <small>May 28, 2025</small>
+                        </li>
+                        <li>
+                            ::marker
+                            <a href="#">Harvest Now, Decrypt Later: The Silent Threat</a>
+                            <br>
+                            <small>May 20, 2025</small>
+                        </li>
+                        <li>
+                            ::marker
+                            <a href="#">Can AI Help Us Stay Ahead of Quantum Threats?</a>
+                            <br>
+                            <small>May 14, 2025</small>
+                        </li>
+                    </ul>
+                </div>
+                <div class="sidebar-widget">
+                    <h3>Popular Topics</h3>
+                    <div id="topic-tags">
+                        <a class="tag" href="#" onclick="setTagFilter(event, 'encryption')">Encryption</a>
+
+                        <a class="tag" href="#" onclick="setTagFilter(event, 'quantum-attacks')">Quantam Attacks</a>
+
+                        <a class="tag" href="#" onclick="setTagFilter(event, 'cryptography')">Cryptography</a>
+
+                        <a class="tag" href="#" onclick="setTagFilter(event, 'future-security')">Future Security</a>
+
+                        <a class="tag" href="#" onclick="setTagFilter(event, 'ai-quantum')">AI & Quantum</a>
+
+                        <a class="tag" href="#" onclick="setTagFilter(event, 'all')">View All</a>
+                    </div>
+                </div>
+                <div class="sidebar-widget sidebar-about">
+                    <h3>About This Blog</h3>
+                    <p>QuantumThreat covers the intersection of quantum computing and cybersecurity. Written for
+                        developers, researchers, and curious minds.</p>
+                </div>
+            </aside>
+        </div>
+        <section id="categories">
+            <div class="section-header">
+                <h2>Browse by Topic</h2>
+                <p>Pick a category to explore focused articles.</p>
+            </div>
+            <div id="categories-grid">
+                <div class="category-card" onclick="setCategory(null, 'encryption')">
+                    <span class="category-icon">🔒</span>
+                    <h3>Encryption</h3>
+                    <p>RSA, AES, and how quantum breaks them</p>
+                </div>
+                <div class="category-card" onclick="setCategory(null, 'quantum-attacks')">
+                    <span class="category-icon">⚡</span>
+                    <h3>quantum Attacks</h3>
+                    <P>Shor's and Grover's algorithms explained</P>
+                </div>
+                <div class="category-card" onclick="setCategory(null, 'cryptography')">
+                    <span class="category-icon">🔑</span>
+                    <h3>Cryptography</h3>
+                    <p>Classical vs post-quantum crypto systems</p>
+                </div>
+                <div class="category-card" onclick="setCategory(null, 'future-security')">
+                    <span class="category-icon">🛡️</span>
+                    <h3>Future Security</h3>
+                    <p>NIST standards and quantum-safe protocols</p>
+                </div>
+                <div class="category-card" onclick="setCategory(null, 'ai-quantum')">
+                    <span class="category-icon">🤖</span>
+                    <h3>AI & Quantum</h3>
+                    <p>How AI intersects with quantum threats</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="newslatter">
+            <div class="newslatter-content">
+                <h2>Stay Ahead of the Threat</h2>
+                <p>Get weekly article on quantum security deliverd to your inbox. No spam - unsubscribe anytime.</p>
+                <form id="newslatter-form" onsubmit="subscribeNewsletter(event)">
+                    <div class="newslatter-row">
+                        <input id="newslatter-email" type="email" placeholder="your@email.com" required>
+                        <button class="btn-primary" type="submit">Subscribe</button>
+                    </div>
+                    <p id="newslatter-msg" class="hidden"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer id="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>QuantamThreat</strong>
+                <p>Independent research on the security implications of quantum computing.</p>
+            </div>
+
+            <nav class="footer-links">
+                <h4>Explore</h4>
+                <a href="#posts">Articles</a>
+
+                <a href="#categories">Topics</a>
+
+                <a href="#newsletter">Newsletter</a>
+            </nav>
+            <nav class="footer-links">
+                <h4>Topics</h4>
+                <a href="#">Encryption</a>
+
+                <a href="#">Cryptography</a>
+
+                <a href="#">Quantum Attacks</a>
+
+                <a href="#">Future Security</a>
+            </nav>
+            <div class="footer-links">
+                <h4>About</h4>
+                <p>This is a demo educational blog built with plain HTML, CSS, and JavaScript.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 QuantumThreat Blog. Built for educational purposes.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
